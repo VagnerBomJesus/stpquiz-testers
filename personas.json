@@ -90,6 +90,15 @@
     "device": {"name": "Pixel 8, Android 15", "profile": "pixel_8", "android_api": 35, "font_scale": 1.0, "theme": "dark"}
   },
   {
+    "id": "rita",
+    "platform": "android",
+    "profile": "Student from São Tomé, 19, plays quiz games on her phone between classes, reads European Portuguese.",
+    "goal": "Finish the first history lesson and decide whether the app teaches her something new about São Tomé e Príncipe.",
+    "locale": "pt-PT",
+    "geo": [0.3365, 6.7273],
+    "device": {"name": "Pixel 6, Android 13", "profile": "pixel_6", "android_api": 33, "font_scale": 1.0, "theme": "light"}
+  },
+  {
     "id": "clara",
     "platform": "ios",
     "profile": "Designer, 34, notices every misaligned pixel, refuses location access.",
